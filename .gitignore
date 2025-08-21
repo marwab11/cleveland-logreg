@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+.ipynb_checkpoints/
+
+# data files (do not commit CSVs)
+data/*.csv
+!data/README.md
+!data/.gitkeep
+
